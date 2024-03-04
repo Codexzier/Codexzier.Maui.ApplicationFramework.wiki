@@ -9,6 +9,7 @@
 >  - [[User Settings|Components_UserSettingsPage]]
 >  - [[Animation Helper|Components_AnimationHelperPage]]
 * [[Styles|StylesPage]]
+>  - [[Cyberpunk|Styles_CyberpunkPage]]
 >  - [[Blue Gray|Styles_BlueGrayPage]]
 >  - [[White Gray|Styles_WhiteGrayPage]]
 >  - [[Gray White|Styles_GrayWhitePage]]
